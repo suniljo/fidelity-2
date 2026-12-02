@@ -1,0 +1,95 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.example</groupId>
+	<artifactId>web-app-01</artifactId>
+	<packaging>war</packaging>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>web-app-01 Maven Webapp</name>
+	<url>http://maven.apache.org</url>
+	<description>A Java web application for Expense Management using Java 17+,
+		Servlets (javax), JSP, JSTL, JDBC, MySQL and Apache Tomcat 9.0</description>
+
+
+	<!-- Team Details for the "Project Team" page -->
+	<developers>
+		<developer>
+			<id>1001</id>
+			<name>Jane Doe</name>
+			<email>jane.doe@example.com</email>
+			<roles>
+				<role>Lead Developer</role>
+			</roles>
+		</developer>
+	</developers>
+
+	<!-- License Info -->
+	<licenses>
+		<license>
+			<name>Apache License, Version 2.0</name>
+			<url>https://apache.org</url>
+		</license>
+	</licenses>
+
+	<!-- Source Control Info -->
+	<scm>
+		<connection>scm:git:https://github.com</connection>
+		<url>https://github.com</url>
+	</scm>
+
+	<dependencies>
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>javax.servlet-api</artifactId>
+			<version>4.0.1</version>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>jstl</artifactId>
+			<version>1.2</version>
+		</dependency>
+	</dependencies>
+	
+	<build>
+		<finalName>web-app-01</finalName>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-war-plugin</artifactId>
+				<version>3.4.0</version>
+			</plugin>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-site-plugin</artifactId>
+				<version>3.20.0</version>
+			</plugin>
+		</plugins>
+	</build>
+
+	<reporting>
+		<plugins>
+			<!-- Generates standard project information pages -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-project-info-reports-plugin</artifactId>
+				<version>3.7.0</version>
+			</plugin>
+
+			<!-- Generates Javadoc API documentation from .java files -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-javadoc-plugin</artifactId>
+				<version>3.10.1</version>
+			</plugin>
+
+			<!-- Generates HTML cross-referenced Java source code -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-jxr-plugin</artifactId>
+				<version>3.6.0</version>
+			</plugin>
+		</plugins>
+	</reporting>
+</project>
